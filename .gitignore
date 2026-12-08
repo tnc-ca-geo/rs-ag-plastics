@@ -14,6 +14,7 @@ output/*.png
 output/*.svg
 output/*.xlsx
 output/*.csv
+output/*.pdf
 
 # Exceptions
 !output/validation_data*.csv
