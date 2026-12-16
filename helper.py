@@ -1,4 +1,5 @@
 # editing the geemap.ee_to_df function slightly due to an issue with it's drop call specifying axis
+import ee
 
 def ee_to_df_edit(
     ee_object,
